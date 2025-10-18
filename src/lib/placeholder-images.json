@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "news-1",
+      "description": "Metallica performing live on stage with pyrotechnics.",
+      "imageUrl": "https://images.unsplash.com/photo-1731998423336-2218c0403603?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYW5kJTIwc3RhZ2V8ZW58MHx8fHwxNzYwNzU3MTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band stage"
+    },
+    {
+      "id": "news-2",
+      "description": "Close-up of a guitar with Metallica logo.",
+      "imageUrl": "https://images.unsplash.com/photo-1747494749195-031460c09322?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxndWl0YXIlMjBtdXNpY3xlbnwwfHx8fDE3NjA3NDMxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "guitar music"
+    },
+    {
+      "id": "news-3",
+      "description": "A large crowd at a Metallica concert.",
+      "imageUrl": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb25jZXJ0JTIwY3Jvd2R8ZW58MHx8fHwxNzYwNzUwNTEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concert crowd"
+    },
+    {
+      "id": "news-4",
+      "description": "Black and white photo of the band in a studio.",
+      "imageUrl": "https://images.unsplash.com/photo-1590310182704-037fe3509ada?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYW5kJTIwc3R1ZGlvfGVufDB8fHx8MTc2MDc5MjQ1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band studio"
+    },
+    {
+      "id": "news-5",
+      "description": "Vintage concert ticket for a Metallica show.",
+      "imageUrl": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb25jZXJ0JTIwdGlja2V0fGVufDB8fHx8MTc2MDc4ODY5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concert ticket"
+    },
+    {
+      "id": "news-6",
+      "description": "An artistic shot of a drum kit on a dark stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkcnVtJTIwa2l0fGVufDB8fHx8MTc2MDgxMjEwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drum kit"
+    },
+    {
+      "id": "album-mop",
+      "description": "Album art for Master of Puppets.",
+      "imageUrl": "https://images.unsplash.com/photo-1549574294-caef324f385a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmF2ZXlhcmQlMjBjcm9zc2VzfGVufDB8fHx8MTc2MDgxMjEwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "graveyard crosses"
+    },
+    {
+      "id": "album-ajfa",
+      "description": "Album art for ...And Justice for All.",
+      "imageUrl": "https://images.unsplash.com/photo-1568678833714-caf4b1247dc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGF0dWUlMjBqdXN0aWNlfGVufDB8fHx8MTc2MDgxMjEwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "statue justice"
+    },
+    {
+      "id": "album-black",
+      "description": "Album art for The Black Album.",
+      "imageUrl": "https://images.unsplash.com/photo-1635029079089-271910abe81d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXJrJTIwc25ha2V8ZW58MHx8fHwxNzYwNzgzMDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark snake"
+    },
+    {
+      "id": "album-load",
+      "description": "Album art for Load.",
+      "imageUrl": "https://images.unsplash.com/photo-1602464729960-f95937746b68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMGFydHxlbnwwfHx8fDE3NjA3MzEwMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract art"
+    },
+    {
+      "id": "album-72s",
+      "description": "Album art for 72 Seasons.",
+      "imageUrl": "https://images.unsplash.com/photo-1577451581039-032debfb47b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx5ZWxsb3clMjBjcmlifGVufDB8fHx8MTc2MDgxMjEwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yellow crib"
+    },
+    {
+      "id": "member-james",
+      "description": "Portrait of James Hetfield.",
+      "imageUrl": "https://images.unsplash.com/photo-1623517272043-cae1572afc96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBzaW5naW5nfGVufDB8fHx8MTc2MDc4MjA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man singing"
+    },
+    {
+      "id": "member-lars",
+      "description": "Portrait of Lars Ulrich.",
+      "imageUrl": "https://images.unsplash.com/photo-1683339120257-498c871204d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBkcnVtbWVyfGVufDB8fHx8MTc2MDgxMjEwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man drummer"
+    },
+    {
+      "id": "member-kirk",
+      "description": "Portrait of Kirk Hammett.",
+      "imageUrl": "https://images.unsplash.com/photo-1653820387149-369693dcb791?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBndWl0YXJpc3R8ZW58MHx8fHwxNzYwODEyMTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man guitarist"
+    },
+    {
+      "id": "member-robert",
+      "description": "Portrait of Robert Trujillo.",
+      "imageUrl": "https://images.unsplash.com/photo-1579980645199-c2acb89ec42b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBiYXNzaXN0fGVufDB8fHx8MTc2MDgxMjEwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man bassist"
+    }
+  ]
 }

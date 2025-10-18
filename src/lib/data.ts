@@ -1,0 +1,162 @@
+import type { NewsArticle, Album, TourDate, BandMember } from './types';
+
+export const news: NewsArticle[] = [
+  {
+    id: 'news-1',
+    title: 'M72 World Tour Continues to Shatter Records',
+    date: 'August 15, 2024',
+    excerpt: 'The M72 World Tour is proving to be another monumental success for the band, with sold-out stadiums across Europe and North America.',
+    image: { id: 'news-1' },
+  },
+  {
+    id: 'news-2',
+    title: 'New Signature Guitar Series Announced',
+    date: 'August 10, 2024',
+    excerpt: 'In partnership with ESP, James and Kirk have unveiled a new line of signature series guitars, inspired by their iconic on-stage instruments.',
+    image: { id: 'news-2' },
+  },
+  {
+    id: 'news-3',
+    title: 'All Within My Hands Foundation Update',
+    date: 'August 5, 2024',
+    excerpt: 'The band\'s foundation, All Within My Hands, has announced a new initiative to support music education in underprivileged communities.',
+    image: { id: 'news-3' },
+  },
+  {
+    id: 'news-4',
+    title: 'From The Archives: Unseen Studio Footage',
+    date: 'July 28, 2024',
+    excerpt: 'Rare, never-before-seen footage from the recording sessions of "The Black Album" has been released for Fifth Members.',
+    image: { id: 'news-4' },
+  },
+  {
+    id: 'news-5',
+    title: 'Pop-Up Shops Announced for M72 Tour',
+    date: 'July 22, 2024',
+    excerpt: 'Exclusive merchandise and experiences will be available at pop-up shops in select cities on the M72 World Tour.',
+    image: { id: 'news-5' },
+  },
+  {
+    id: 'news-6',
+    title: 'Lars Ulrich on the Future of Metallica',
+    date: 'July 15, 2024',
+    excerpt: 'In a recent interview, Lars discusses the band\'s creative process and what fans can expect in the coming years.',
+    image: { id: 'news-6' },
+  },
+];
+
+export const albums: Album[] = [
+  {
+    id: 'album-72s',
+    title: '72 Seasons',
+    releaseYear: 2023,
+    image: { id: 'album-72s' },
+    tracks: [
+      { number: 1, title: '72 Seasons', duration: '7:39' },
+      { number: 2, title: 'Shadows Follow', duration: '6:12' },
+      { number: 3, title: 'Screaming Suicide', duration: '5:30' },
+      { number: 4, title: 'Sleepwalk My Life Away', duration: '6:56' },
+      { number: 5, title: 'You Must Burn!', duration: '7:03' },
+      { number: 6, title: 'Lux Æterna', duration: '3:26' },
+      { number: 7, title: 'Crown of Barbed Wire', duration: '5:49' },
+      { number: 8, title: 'Chasing Light', duration: '6:45' },
+      { number: 9, title: 'If Darkness Had a Son', duration: '6:36' },
+      { number: 10, title: 'Too Far Gone?', duration: '4:34' },
+      { number: 11, title: 'Room of Mirrors', duration: '5:34' },
+      { number: 12, title: 'Inamorata', duration: '11:10' },
+    ],
+  },
+  {
+    id: 'album-black',
+    title: 'Metallica (The Black Album)',
+    releaseYear: 1991,
+    image: { id: 'album-black' },
+    tracks: [
+      { number: 1, title: 'Enter Sandman', duration: '5:31' },
+      { number: 2, title: 'Sad but True', duration: '5:24' },
+      { number: 3, title: 'Holier Than Thou', duration: '3:47' },
+      { number: 4, title: 'The Unforgiven', duration: '6:27' },
+      { number: 5, title: 'Wherever I May Roam', duration: '6:44' },
+      { number: 6, title: 'Don\'t Tread on Me', duration: '4:00' },
+      { number: 7, title: 'Through the Never', duration: '4:04' },
+      { number: 8, title: 'Nothing Else Matters', duration: '6:28' },
+      { number: 9, title: 'Of Wolf and Man', duration: '4:16' },
+      { number: 10, title: 'The God That Failed', duration: '5:08' },
+      { number: 11, title: 'My Friend of Misery', duration: '6:49' },
+      { number: 12, title: 'The Struggle Within', duration: '3:53' },
+    ],
+  },
+  {
+    id: 'album-ajfa',
+    title: '...And Justice for All',
+    releaseYear: 1988,
+    image: { id: 'album-ajfa' },
+    tracks: [
+        { number: 1, title: 'Blackened', duration: '6:41' },
+        { number: 2, title: '...And Justice for All', duration: '9:46' },
+        { number: 3, title: 'Eye of the Beholder', duration: '6:30' },
+        { number: 4, title: 'One', duration: '7:27' },
+        { number: 5, title: 'The Shortest Straw', duration: '6:35' },
+        { number: 6, title: 'Harvester of Sorrow', duration: '5:45' },
+        { number: 7, title: 'The Frayed Ends of Sanity', duration: '7:44' },
+        { number: 8, title: 'To Live Is to Die', duration: '9:48' },
+        { number: 9, title: 'Dyers Eve', duration: '5:13' },
+    ],
+  },
+  {
+    id: 'album-mop',
+    title: 'Master of Puppets',
+    releaseYear: 1986,
+    image: { id: 'album-mop' },
+    tracks: [
+      { number: 1, title: 'Battery', duration: '5:12' },
+      { number: 2, title: 'Master of Puppets', duration: '8:35' },
+      { number: 3, title: 'The Thing That Should Not Be', duration: '6:36' },
+      { number: 4, title: 'Welcome Home (Sanitarium)', duration: '6:27' },
+      { number: 5, title: 'Disposable Heroes', duration: '8:16' },
+      { number: 6, title: 'Leper Messiah', duration: '5:40' },
+      { number: 7, title: 'Orion (Instrumental)', duration: '8:27' },
+      { number: 8, title: 'Damage, Inc.', duration: '5:32' },
+    ],
+  },
+];
+
+export const tourDates: TourDate[] = [
+    { id: 'tour-1', date: 'SEP 20, 2024', city: 'Mexico City', country: 'Mexico', venue: 'Foro Sol' },
+    { id: 'tour-2', date: 'SEP 22, 2024', city: 'Mexico City', country: 'Mexico', venue: 'Foro Sol' },
+    { id: 'tour-3', date: 'SEP 27, 2024', city: 'Mexico City', country: 'Mexico', venue: 'Foro Sol' },
+    { id: 'tour-4', date: 'SEP 29, 2024', city: 'Mexico City', country: 'Mexico', venue: 'Foro Sol' },
+    { id: 'tour-5', date: 'NOV 01, 2024', city: 'Indianapolis', country: 'USA', venue: 'Lucas Oil Stadium' },
+    { id: 'tour-6', date: 'NOV 03, 2024', city: 'Indianapolis', country: 'USA', venue: 'Lucas Oil Stadium' },
+];
+
+export const bandMembers: BandMember[] = [
+  {
+    id: 'member-james',
+    name: 'James Hetfield',
+    role: 'Vocals, Rhythm Guitar',
+    bio: 'A co-founder of Metallica, James Hetfield is the band\'s primary lyricist and creative force. His powerful vocals and aggressive rhythm guitar style have defined the sound of metal for decades. Known for his intense stage presence, Hetfield\'s songwriting often explores themes of anger, personal struggle, and social commentary.',
+    image: { id: 'member-james' },
+  },
+  {
+    id: 'member-lars',
+    name: 'Lars Ulrich',
+    role: 'Drums',
+    bio: 'The other co-founder of Metallica, Lars Ulrich\'s energetic and complex drumming is a cornerstone of the band\'s sound. Born in Denmark, he moved to Los Angeles as a teenager and placed a classified ad that led to the formation of Metallica. Beyond drumming, Ulrich is heavily involved in the band\'s business and creative decisions.',
+    image: { id: 'member-lars' },
+  },
+  {
+    id: 'member-kirk',
+    name: 'Kirk Hammett',
+    role: 'Lead Guitar',
+    bio: 'Kirk Hammett joined Metallica in 1983, replacing Dave Mustaine. A student of the legendary Joe Satriani, Hammett\'s virtuosic and melodic solos are a hallmark of Metallica\'s music. His use of the wah-wah pedal is iconic, and he has contributed countless memorable riffs and leads to the band\'s discography.',
+    image: { id: 'member-kirk' },
+  },
+  {
+    id: 'member-robert',
+    name: 'Robert Trujillo',
+    role: 'Bass',
+    bio: 'Robert Trujillo became Metallica\'s bassist in 2003, bringing a powerful, finger-style playing technique and an infectious energy to the stage. Before joining Metallica, he played with Suicidal Tendencies, Infectious Grooves, and Ozzy Osbourne. Trujillo\'s solid low-end and backing vocals provide a formidable foundation for the band.',
+    image: { id: 'member-robert' },
+  },
+];
